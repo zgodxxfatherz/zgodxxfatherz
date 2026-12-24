@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="390" viewBox="0 0 1200 390" role="img" aria-label="Mohammad Gharib — Artificial Intelligence and Network Security. Doctor Doom in an emerald hood.">
+<defs>
+<radialGradient id="bg" cx="77%" cy="49%" r="70%"><stop stop-color="#128059"/><stop offset=".52" stop-color="#082f28"/><stop offset="1" stop-color="#061718"/></radialGradient>
+<linearGradient id="steel" x2="1" y2=".3"><stop stop-color="#426165"/><stop offset=".32" stop-color="#f8f6df"/><stop offset=".55" stop-color="#9bb6af"/><stop offset=".58" stop-color="#526569"/><stop offset="1" stop-color="#132730"/></linearGradient>
+<linearGradient id="cloth" x2="0.9" y2=".2"><stop stop-color="#82efaa"/><stop offset=".1" stop-color="#11805a"/><stop offset=".45" stop-color="#07563e"/><stop offset="1" stop-color="#02191d"/></linearGradient>
+<linearGradient id="gold"><stop stop-color="#9d6834"/><stop offset=".45" stop-color="#ffe2a1"/><stop offset="1" stop-color="#98612e"/></linearGradient>
+<pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.1" fill="#9be2ae" opacity=".23"/></pattern>
+</defs>
+<path fill="url(#bg)" d="M0 0H1200V390H0z"/>
+<path fill="url(#grid)" d="M0 0H1200V390H0z"/>
+<g fill="none" stroke="#90d5a5" opacity=".45">
+<circle cx="909" cy="201" r="266"/><circle cx="909" cy="201" r="250" stroke-dasharray="2 7" stroke-width="5"/><circle cx="909" cy="201" r="226"/>
+<path d="M0 355H513L652 216H1200M54 0V390M0 42H651L733 124M1200 296H1091L885 90H687M667 0L1140 390M667 390L1140 0" opacity=".42"/>
+</g>
+<g fill="#e1be7a"><circle cx="513" cy="355" r="4"/><circle cx="651" cy="42" r="4"/><circle cx="54" cy="42" r="3"/></g>
+<g font-family="Georgia, 'Times New Roman', serif" fill="#f3f1df" font-weight="bold">
+<text x="85" y="162" font-size="82" letter-spacing="1">MOHAMMAD</text>
+<text x="83" y="254" font-size="102" letter-spacing="6">GHARIB</text>
+</g>
+<path stroke="#e0b571" stroke-width="2" d="M89 285H564"/>
+<text x="90" y="324" font-family="Arial, sans-serif" font-size="22" font-weight="bold" letter-spacing="3.1" fill="#e8c989">AI  /  NETWORK SECURITY</text>
+<g stroke="#031417" stroke-width="5" stroke-linejoin="round">
+<path fill="url(#cloth)" d="M562 400Q601 330 718 309L682 289Q709 256 723 173Q749 53 816 15Q910-36 990 19Q1086 77 1107 221L1155 301L1101 314Q1194 336 1224 385V400Z"/>
+<path fill="#021518" d="M716 284Q765 116 851 84L905 62L987 104Q1054 174 1084 287L920 390Z"/>
+<path fill="url(#steel)" d="M792 132L890 70L1008 133L994 245L969 314L929 352H867L821 313L797 227Z"/>
+<path fill="#243740" d="M904 88L994 146L973 181L920 194Z"/>
+<path fill="#f6f7df" d="M813 143L887 95L872 184L821 166Z" stroke="none"/>
+<path fill="#071919" d="M804 161L883 192L866 210L815 194ZM989 161L912 192L930 210L981 194Z"/>
+<path fill="#b4ff9e" stroke="none" d="M826 179L864 194L843 192ZM969 179L933 194L953 192Z"/>
+<path fill="#6c8984" d="M807 210L857 222L831 247L849 311L821 287ZM986 210L940 222L961 248L946 310L974 286Z"/>
+<path fill="url(#steel)" d="M873 192L898 184L920 192L938 251L897 268L855 250Z"/>
+<path fill="#14262d" stroke="none" d="M899 189L928 248L898 258Z"/>
+<path fill="url(#steel)" d="M839 254L899 268L955 254L944 313L924 334H870L850 312Z"/>
+<path stroke-width="8" d="M857 273L863 305M873 277L877 315M889 280L890 318M905 280L904 318M921 277L917 315M937 273L931 305"/>
+<g fill="#e8e8ce" stroke-width="2"><circle cx="818" cy="151" r="5"/><circle cx="976" cy="151" r="5"/><circle cx="827" cy="225" r="4"/><circle cx="968" cy="225" r="4"/><circle cx="898" cy="155" r="5"/></g>
+<path fill="url(#cloth)" d="M698 286Q731 145 802 66Q854 3 937 34Q1036 67 1093 278L1017 167L944 113L892 91L818 133L754 212Z"/>
+<path fill="#072625" stroke="none" d="M726 225Q780 83 849 67L797 118L899 62L998 121L919 88L898 85L805 137ZM958 55Q1040 125 1052 183L995 112Z"/>
+<path fill="none" stroke="#4ccb8c" stroke-width="3" d="M708 243Q749 80 827 33M749 155Q791 81 867 49M600 374L710 332L794 351"/>
+<path fill="url(#cloth)" d="M682 287Q785 327 949 395H713L611 373L722 328ZM1156 289Q1040 331 863 396H1208L1152 360L1073 337Z"/>
+<path stroke="#0a362e" stroke-width="9" d="M710 311L845 373M1097 322L955 378"/>
+<g fill="url(#gold)"><circle cx="760" cy="378" r="55"/><circle cx="1052" cy="378" r="55"/></g>
+<g stroke="#70502c" stroke-width="3" fill="none"><circle cx="760" cy="378" r="43"/><circle cx="1052" cy="378" r="43"/></g>
+</g></svg>

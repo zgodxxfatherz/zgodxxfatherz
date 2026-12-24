@@ -1,67 +1,31 @@
-# zgodxxfatherz
+![Mohammad Gharib | AI and Network Security | Doctor Doom](./doom-profile.svg)
 
-Desktop and networking tooling built to solve one specific problem well, then shipped.
+I’m **Mohammad Gharib**, an MSc student in Artificial Intelligence. I studied Computer Engineering at Sharif University of Technology. My research interests center on how machine learning can help detect attacks in network traffic.
 
-I write small, dependency-light applications — mostly Electron and Node — where the
-interesting part is the protocol handling and the failure modes, not the UI.
+I also build desktop tools for real networks. One question I keep coming back to is simple. When an app says *connected*, what has it actually checked?
 
-## What I work on
+### Featured project  ·  [v2ray-simple](https://github.com/zgodxxfatherz/v2ray-simple)
 
-**Protocol and network clients.** Parsing wire formats into structured config,
-managing long-lived child processes, and dealing with the reality that users run on
-machines and networks that are older or stranger than you'd assume.
+A lightweight Electron client for Xray-core. It turns VLESS, VMess and Trojan links into configurations, manages the system proxy and cleans up when the app exits.
 
-**Reverse-engineering real constraints.** Several of the pinned versions in my repos
-are not preferences — they are the last releases that run on the target OS. Finding
-that boundary and documenting *why* is most of the work.
+The connection test sends an HTTP request through SOCKS5 and TLS. That catches a failure a local port check can miss — a running proxy that cannot reach its destination.
 
-**Failure handling that tells the truth.** A tool that reports success while the
-proxy is dead is worse than one that crashes. I'd rather name the exact failure than
-round it to a green check.
+<details>
+<summary><strong>Implementation notes</strong></summary>
 
----
+- The client checks for port conflicts before launching Xray.
+- The parser handles Reality, WebSocket, gRPC, HTTPUpgrade, H2 and TCP.
+- The Windows 7/8 build pins compatible Electron and Xray versions.
+- Offline tests check generated configurations without live server credentials.
 
-## Featured
+</details>
 
-### [v2ray-simple](https://github.com/zgodxxfatherz/v2ray-simple) · Electron · MIT
+### Research and tools
 
-A minimal desktop client for Xray-core. Paste a `vless://`, `vmess://` or `trojan://`
-link, press Connect, and the OS system proxy is routed through it.
+| Area | What I work with |
+| --- | --- |
+| Machine learning | Python, NumPy, Matplotlib, Jupyter, Kaggle |
+| Network security | Traffic classification, intrusion detection, fuzzy inference |
+| Desktop development | JavaScript, Node.js, Electron, PowerShell, Git |
 
-- Link parsing for VLESS, VMess and Trojan — Reality, WS, gRPC, httpUpgrade, h2, TCP
-- System proxy across Windows, macOS and Linux, with automatic cleanup on exit and crash
-- Connectivity test that makes a real SOCKS5 → TLS → HTTP request, not a port check
-- Refuses to start when the ports are already taken, instead of claiming to be connected
-- 9 passing tests, no network required to run them
-- Windows 7/8 build pinned to the last Electron and Xray releases that support it
-
-<p align="left">
-  <img src="https://img.shields.io/badge/tests-9%20passing-brightgreen" alt="9 tests passing">
-  <img src="https://img.shields.io/badge/license-MIT-blue" alt="MIT license">
-  <img src="https://img.shields.io/badge/Electron-31-47848F" alt="Electron 31">
-</p>
-
----
-
-## How I work
-
-- **Read the source before writing a line of the wrapper.** Version constraints are
-  discovered, not assumed.
-- **Tests assert on generated objects**, not on live network calls, so the suite is
-  fast and deterministic.
-- **Document the constraint, not just the fix.** If a version is pinned, the README says
-  which version broke and why.
-- **No secrets in git.** Diagnostic scripts that contain live server credentials stay
-  out of the repository, even when they are useful.
-
-## Languages and tools
-
-JavaScript · Node.js · Electron · Git · Windows · PowerShell
-
-## Contact
-
-Open an issue on a project, or reach me through GitHub.
-
----
-
-<p align="center"><sub>Built with care. All source available under MIT.</sub></p>
+For a bug report or a technical question, [open an issue](https://github.com/zgodxxfatherz/v2ray-simple/issues).
